@@ -7,12 +7,12 @@ ________________________________________
 *       KSBs must be demonstrated, including coding (general purpose and infrastructure), CI/CD pipelines, security, and monitoring.
 *       Details to Add: Clarify how much time each phase will take and list the stakeholders involved in project validation.
 2.	Define Scope and Architecture:
-*       Scope:
+o       Scope:
 *       Build an application with AI integration for content rewriting.
 *       Deploy cloud infrastructure via AWS CloudFormation.
 *       Implement CI/CD pipelines with GitHub Actions.
 *       Ensure robust security with tools like Cloudflare.
-*       Architecture:
+o       Architecture:
 *       Use MariaDB for storing rewritten content.
 *       Leverage AWS for scalable hosting.
 *       Use the OpenAI API for content generation.

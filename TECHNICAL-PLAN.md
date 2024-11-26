@@ -1,5 +1,7 @@
 ### TECHNICAL PLAN
 Here’s my tailored technical plan. This will serve as a robust template for my project.
+
+
 ________________________________________
 ## Phase 1: Initialization and Planning
 1.	Understand Project Requirements:
@@ -22,6 +24,9 @@ o       Architecture:
 * 	Establish branching strategies (main, development, feature/*).
 * 	Add .gitignore to exclude unnecessary files (e.g., API keys, environment files).
 * 	Details to Add: Write down naming conventions for branches and describe how feature toggling will be used to test new code.
+
+
+
 ________________________________________
 ## Phase 2: Research and Design
 4.	Research Tools and Libraries:
@@ -39,6 +44,9 @@ o	Application:
 * 	Use JavaScript and PHP for backend and API integration.
 * 	Design a simple UI with clear fields for input/output.
 * 	Details to Add: Include wireframes for the UI and provide a sample YAML snippet for the CloudFormation template.
+
+
+
 ________________________________________
 ## Phase 3: Development
 6.	Set Up Cloud Infrastructure:
@@ -62,6 +70,9 @@ o	Configure GitHub Actions to automate:
 * 	Running unit tests on every commit.
 * 	Building and deploying code to AWS.
 o	Details to Add: Share an example GitHub Actions YAML configuration file.
+
+
+
 ________________________________________
 ## Phase 4: Testing
 10.	Write and Execute Tests:
@@ -73,6 +84,9 @@ ________________________________________
 * 	Use AWS CloudWatch to track metrics like CPU usage and error rates.
 * 	Configure Cloudflare Analytics to detect unusual traffic patterns.
 * 	Details to Add: Describe specific alert thresholds (e.g., memory usage >80%) and actions triggered by alerts.
+
+
+
 ________________________________________
 ## Phase 5: Optimization
 12.	Refactor and Optimize Code:
@@ -83,6 +97,9 @@ ________________________________________
 * 	Encrypt sensitive data in MariaDB using encryption at rest.
 *	Ensure all API keys are stored securely in AWS Secrets Manager.
 * 	Details to Add: Write down a list of security tests and audits planned for post-deployment.
+
+
+
  ________________________________________
 ## Phase 6: Finalization and Deployment
 14.	Deploy to Production:
@@ -98,6 +115,9 @@ ________________________________________
 * 	Architecture diagrams.
 * 	Instructions for deployment and troubleshooting.
 * 	Details to Add: Include a detailed troubleshooting guide for common issues.
+
+
+
 ________________________________________
 ## Phase 7: Assessment Preparation
 17.	Prepare Evidence for EPAO:

@@ -1,3 +1,11 @@
+# Project Title:
+AI-Powered Content Creation Tool to Standardise Third-Party Product Content for JD Sports
+
+Project Overview:
+This project addresses the challenge of maintaining consistent and brand-aligned product content on JD Sports’ platform, particularly for third-party products. Inconsistent descriptions and tones can dilute JD’s brand narrative and negatively impact the customer experience.
+
+To solve this, I am developing an AI-powered content creation tool that automatically rewrites and standardises third-party product descriptions to align with JD Sports’ editorial and brand guidelines. This application integrates with the OpenAI API for content generation, ensuring all product descriptions meet JD’s tone of voice, style, and compliance standards.
+
 ## **Phase 1: Initialization and Planning**
 
 1. **Understand Project Requirements**:

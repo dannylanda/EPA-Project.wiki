@@ -10,9 +10,8 @@ Here’s a step-by-step guide I’ve put together to show how I set up an EC2 in
 First things first, I logged into the AWS Management Console. From there, I searched for **EC2** and jumped into the dashboard.
 
 ### **Launch an Instance**
-- **Choose AMI**: I went with **Ubuntu 20.04 LTS** because it’s stable, reliable, and well-supported.  
+- **Choose AMI**: I went with **Ubuntu 24.04 LTS** because it’s stable, reliable, and well-supported.  
 - **Instance Type**: Picked a **t2.micro**, which is free-tier eligible and more than capable for this project.  
-- **Key Pair Setup**: Created a key pair (named it something like `my-ec2-key`) and downloaded the `.pem` file. Kept it safe in `~/.ssh/` so I could connect to the instance later.  
 - **Security Group**:  
   - Opened up **SSH (port 22)** access but only from my IP.  
   - If I needed to run a web server, I’d open **HTTP (port 80)** to everyone (`0.0.0.0/0`).  
@@ -79,9 +78,9 @@ sudo apt install git -y
 ```
 
 ### **Generate SSH Key for Git**
-Since I was working with a private repository, I generated a new SSH key on the instance:
+Since I was working with a private repository initially, I generated a new SSH key on the instance:
 ```bash
-ssh-keygen -t rsa -b 4096 -C "ec2-instance@example.com"
+ssh-keygen -t rsa -b 4096 -C "ec2-instance@example.com" (for security i've not listed mine)
 ```
 Saved the key to the default location (`/home/ubuntu/.ssh/id_rsa`) and added it to the SSH agent:
 ```bash
@@ -94,12 +93,12 @@ I added the public key to my Git hosting platform. First, I retrieved the key:
 ```bash
 cat ~/.ssh/id_rsa.pub
 ```
-Then I copied it and added it to **GitHub > Settings > SSH and GPG Keys** (or **GitLab > SSH Keys**).
+Then I copied it and added it to **GitHub > Settings > SSH and GPG Keys**.
 
 ### **Clone the Repository**
 Finally, I cloned my private repository onto the instance using the SSH URL:
 ```bash
-git clone git@github.com:your-username/your-private-repo.git
+git clone git@github.com:your-username/your-private-repo.git (hidden my repo for security purposes)
 ```
 
 ---
@@ -142,28 +141,10 @@ I didn’t want to overcomplicate things. This two-branch system is easy to mana
 
 This way, I always know what’s going on with my code, and I can quickly track or roll back changes if needed.
 
----
-
-## **Step 6: Automate Security Updates (Optional)**
-
-To make life easier, I set up automatic updates for security patches:
-```bash
-sudo apt install unattended-upgrades -y
-sudo dpkg-reconfigure --priority=low unattended-upgrades
-```
-I then configured auto-upgrades:
-```bash
-sudo nano /etc/apt/apt.conf.d/20auto-upgrades
-```
-Added:
-```text
-APT::Periodic::Update-Package-Lists "1";
-APT::Periodic::Unattended-Upgrade "1";
-```
 
 ---
 
-## **Step 7: Monitor and Test**
+## **Step 6: Monitor and Test**
 
 ### **Test Git Integration**
 I made sure the Git setup worked by testing `git pull` and `git push`:
